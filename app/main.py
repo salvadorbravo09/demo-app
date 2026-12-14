@@ -3,7 +3,7 @@ import socket
 
 from fastapi import FastAPI
 
-app = FastAPI(title="demo-app-v2")
+app = FastAPI(title="demo-app")
 
 VERSION = os.getenv("APP_VERSION", "dev")
 
