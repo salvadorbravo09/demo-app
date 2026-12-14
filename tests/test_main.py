@@ -16,7 +16,7 @@ def test_root():
 def test_health():
     r = client.get("/health")
     assert r.status_code == 200
-    assert r.json() == {"status": "ok"}
+    assert r.json() == {"status": "roto"}
 
 
 def test_secret_check_sin_password(monkeypatch):
